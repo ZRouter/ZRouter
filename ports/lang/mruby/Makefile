@@ -1,9 +1,9 @@
 PORTNAME=	mruby
-PORTVERSION=	4.0.0
+PORTVERSION=	4.1.1
 CATEGORIES=	lang
-DISTNAME=	${PORTVERSION}
+DISTNAME=	mruby-${PORTVERSION}
 EXTRACT_SUFX=	.tar.gz
-MASTER_SITES=	https://github.com/mruby/mruby/archive/
+MASTER_SITES=	https://github.com/mruby/mruby/releases/download/${PORTVERSION}/
 
 WRKSRC=		${WRKDIR}/${PORTNAME}-${PORTVERSION}
 #WRKSRC=		${WRKDIR}/${DISTNAME}

@@ -18,4 +18,7 @@ MRuby::CrossBuild.new('zrouter') do |conf|
 
   conf.gembox 'default'
 
+  # Cosmopolitan provides POSIX compatibility
+  conf.ports :posix
+
 end
