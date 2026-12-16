@@ -17,6 +17,10 @@ MRuby::CrossBuild.new('zrouter') do |conf|
   end
 
   conf.gembox 'default'
+  conf.gems.delete('mruby-bin-debugger')
+  conf.gems.delete('mruby-bin-mirb')
+  conf.gems.delete('mruby-bin-mrbc')
+  conf.gems.delete('mruby-bin-strip')
 
   # Cosmopolitan provides POSIX compatibility
   conf.ports :posix
