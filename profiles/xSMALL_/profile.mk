@@ -8,7 +8,6 @@ WORLD_BUILD_ENV_EXTRA+=WITHOUT_OPENSSL=yes
 
 WORLD_SUBDIRS_LIB+= \
 	libregex \
-	lib80211 \
 	libbz2 \
 	libc \
 	libedit \
@@ -18,7 +17,6 @@ WORLD_SUBDIRS_LIB+= \
 	libjail \
 	libkiconv \
 	libkvm \
-	liblzma \
 	msun \
 	libmd \
 	libpam/libpam \
@@ -40,7 +38,6 @@ WORLD_SUBDIRS_LIB+=ncurses/ncurses ncurses/tinfo
 WORLD_SUBDIRS_LIB+= \
 	libexpat \
 	libelf \
-	libnv \
 	libthr \
 
 # pam use
