@@ -111,14 +111,13 @@
 				};
 			};
 
-/*
 			partition@50000 {
 				compatible = "openwrt,uimage", "denx,uimage";
 				openwrt,padding = <32>;
 				label = "firmware";
 				reg = <0x50000 0xf90000>;
 			};
-*/
+/*
 			partition@50000 {
 				label = "kernel";
 				reg = <0x50000 0x130000>;
@@ -127,6 +126,7 @@
 				label = "rootfs";
 				reg = <0x180000 0xe60000>;
 			};
+*/
 			partition@50000u {
 				label = "upgrade";
 				reg = <0x50000 0xf90000>;
